@@ -1,0 +1,17 @@
+# Adapt these rules to your actual stack; inspect ignored paths before staging.
+# Local environment files at any level. Examples must contain placeholders only.
+.env
+.env.*
+!.env.example
+
+# Common dependency and interpreter caches.
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Root-level generated output and local runtime only; not nested source folders.
+/dist/
+/build/
+/runtime/
+/tmp/

@@ -1,0 +1,7 @@
+# Local generated files and secrets; inspect before staging.
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
