@@ -1,14 +1,28 @@
 # Publication checklist
 
-AEKit is intended for open-source release. MIT has been selected for the original documentation, templates and software examples; see [LICENSE](../LICENSE) and [AUTHORS.md](../AUTHORS.md). Ownership of each contribution and compatibility of third-party material still require clearance before external distribution.
+AEKit is intended for open-source distribution under [MIT](../LICENSE). [AUTHORS.md](../AUTHORS.md) identifies the project initiator and maintainer. A license file is not proof of ownership of every contribution.
 
-Before publication:
+## Provenance and rights
 
-- Confirm rights clearance and final attribution. The selected repository is `vsnetkov/AEKit`; this is not a trademark clearance.
-- Verify LICENSE and applicable notices; review provenance, third-party material and contributions.
-- Review every file and Git history for secrets, internal paths, identifiers, private data and unlicensed material. Do not import private history.
-- Confirm a maintainer contact and contribution terms.
-- Validate links, examples and template use in an isolated synthetic workspace.
-- Obtain independent review of the exact candidate and explicit authorization to create a public repository and publish.
+The kit contains engineering guidance and templates developed from the project's own working practices, with AI-assisted drafting and editing, and an isolated synthetic Python example using the standard library. The MIT license text is included as the selected license. No application runtime, private repository history or third-party software dependency is intended to be distributed with the kit.
 
-The local candidate includes the selected license text but is not a public release. Do not publish until the remaining gates are satisfied and the owner explicitly authorizes publication.
+For each release, verify actual contents and provenance. The owner must confirm the right to distribute the material under MIT, including any employer, client or third-party restrictions, applicable notices and any known naming-rights concerns. Selection of the repository name is not trademark clearance.
+
+## Before public visibility
+
+- Pin the release commit and verify the full history and file inventory for private information, secrets and third-party material.
+- Validate links, examples and template use in an isolated synthetic workspace; record results and limitations.
+- Obtain a separate read-only review of the exact candidate and resolve release blockers.
+- Confirm the maintainer, contribution terms and security reporting plan in [SECURITY.md](../SECURITY.md).
+- Record owner authorization for public exposure of the exact candidate. Synchronize that candidate to the private repository and verify its remote SHA before changing visibility.
+
+Changing visibility exposes the repository and its history; do not treat changing it back as undoing disclosure.
+
+## Authorized launch and release
+
+- Change visibility only after the pre-visibility requirements are satisfied and the owner explicitly approves public exposure.
+- Enable GitHub private vulnerability reporting immediately after opening the repository; verify that it is enabled. GitHub provides this feature for public repositories. See [GitHub guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
+- Verify the publicly reachable repository, license and intended commit. If reporting or other required verification fails, stop before tagging or announcing the release and resolve it with the maintainer.
+- Create the version tag and release for the verified commit only after the launch checks pass. Confirm the release points to that commit.
+
+Keep the actual approval and execution evidence separate from these reusable instructions. This checklist does not authorize or certify publication.

@@ -20,3 +20,9 @@ This is a local candidate, not a tagged, licensed or published release.
 - Adopted AEKit as the project name, added the selected MIT license and author credit.
 - Clarified contribution terms and private security reporting requirements.
 - Prepared the first local Git baseline without importing private repository history. No public release or tag is claimed.
+
+## 0.1.0 release preparation — 2026-12-25
+
+- Verified the initial private GitHub transfer and clarified the provenance and publication checklist.
+- Defined the security reporting channel, safe fallback and verification order for the public launch.
+- Aligned version information in both README files without claiming that a release has occurred.

@@ -4,7 +4,7 @@
 
 [Русская версия](README.ru.md) · [Engineering standard](docs/engineering-standard.md) · [Templates](templates/README.md)
 
-Status: **0.1.0 pre-publication candidate**. AEKit is intended for open-source distribution under MIT. Public release and clearance of all rights remain pending.
+Version: **0.1.0**. Published versions, when available, are listed in [GitHub Releases](https://github.com/vsnetkov/AEKit/releases).
 
 AI agents can accelerate implementation, but speed is not a substitute for scope, reproducibility, security or independent verification. AEKit makes these practices explicit without introducing another IDE, agent runtime, management server or mandatory dependency.
 
@@ -44,4 +44,4 @@ English and [Russian templates](templates/ru/README.md) are available. The [work
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [plan.md](plan.md) and [CHANGELOG.md](CHANGELOG.md).
 
-License: [MIT](LICENSE). Author: [Валерий Снетков](AUTHORS.md). The first public release is pending rights clearance, review and approval; see the [publication checklist](docs/publication.md).
+License: [MIT](LICENSE). Author: [Валерий Снетков](AUTHORS.md). See the [publication checklist](docs/publication.md) for the maintainer's release process.
