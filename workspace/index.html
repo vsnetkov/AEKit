@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>AEKit — Workspace Builder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <script defer src="model.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="zip.js"></script>
+  <script defer src="ui.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="#top" aria-label="AEKit">AE<span>Kit</span><small>Workspace Builder</small></a>
+    <nav aria-label="Navigation">
+      <a href="#builder" data-t="navBuilder">Конструктор</a>
+      <a href="#structure" data-t="navStructure">Структура</a>
+      <a href="#catalog" data-t="navCatalog">Каталог</a>
+    </nav>
+    <button id="language" type="button" class="language" aria-label="Switch to English">EN</button>
+  </header>
+  <main id="top">
+    <section class="intro">
+      <div class="edition">AEKIT / WORKSPACE SYSTEM</div>
+      <h1 data-t="hero">От идеи до организованного проекта.</h1>
+      <p data-t="lead">Один корень для продуктов, клиентской работы и внутренних инструментов. Выберите назначение, структуру и уровень риска; получите план, инструкции агенту и готовый архив.</p>
+      <p class="fine" data-t="localOnly">Работает локально. Не сканирует диск, не создаёт Git и не отправляет ваши данные. Все пути относительные, все проверки NOT RUN.</p>
+    </section>
+    <section id="builder" class="builder" aria-labelledby="builder-title">
+      <div class="controls">
+        <h2 id="builder-title" data-t="build">01 / Новый проект</h2>
+        <label for="name" data-t="name">Имя каталога</label>
+        <input id="name" maxlength="48" value="TaskBoard" autocomplete="off" spellcheck="false" aria-describedby="nameHint">
+        <small id="nameHint" data-t="nameHint">Латинские буквы, цифры, дефис, подчёркивание. До 48 символов.</small>
+        <label for="category" data-t="category">Назначение проекта</label>
+        <select id="category"></select>
+        <div class="pair">
+          <div><label for="layout" data-t="layout">Организация</label><select id="layout"><option>Classic</option><option selected>Managed</option></select></div>
+          <div><label for="profile" data-t="profile">Инженерный профиль</label><select id="profile"><option>P1</option><option selected>P2</option><option>P3</option><option>P4</option></select></div>
+        </div>
+        <p id="profileHint" class="fine"></p>
+        <label for="lifecycle" data-t="lifecycle">Заявленный lifecycle</label>
+        <select id="lifecycle"></select>
+        <fieldset id="extras"><legend data-t="optional">Дополнительные папки Managed</legend>
+          <div class="checks">
+            <label><input type="checkbox" value="worktrees" checked> worktrees/</label>
+            <label><input type="checkbox" value="assets"> assets/</label>
+            <label><input type="checkbox" value="docs"> docs/</label>
+            <label><input type="checkbox" value="runtime"> runtime/</label>
+          </div>
+        </fieldset>
+        <small data-t="optionalHint">Создавайте только нужные каталоги. Layout, профиль и стек выбираются независимо.</small>
+        <div class="actions">
+          <button type="button" id="add" class="primary" data-t="add">Добавить в каталог</button>
+          <button type="button" id="projectZip" data-t="projectZip">Скачать ZIP проекта</button>
+        </div>
+        <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+      </div>
+      <div class="preview">
+        <div class="preview-head"><div><p data-t="path">Предлагаемый путь</p><h2 id="pathText">Projects/Products/TaskBoard/</h2></div><span class="tag" id="profileTag">P2 / Managed</span></div>
+        <pre id="tree" tabindex="0" aria-label="Project directory tree"></pre>
+        <div class="preview-foot"><div><strong data-t="next">Следующий шаг</strong><p data-t="nextText">Передайте агенту этот план. Уточните область и тесты до записи файлов.</p></div><button type="button" id="copy" data-t="copy">Копировать промпт</button></div>
+        <details><summary data-t="showPrompt">Посмотреть промпт</summary><textarea id="prompt" readonly rows="8" aria-label="Project planning prompt"></textarea></details>
+        <p id="copyMessage" class="fine" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <section id="structure" class="section">
+      <div class="section-title"><h2 data-t="structureTitle">02 / Рабочее пространство</h2><p data-t="structureIntro">Классификация по назначению, а не по технологии. Компоненты одного продукта остаются вместе.</p></div>
+      <div class="structure-grid">
+        <pre id="workspaceTree" tabindex="0" aria-label="Workspace directory tree"></pre>
+        <div class="structure-explain">
+          <h3 data-t="placements">Куда помещать проекты</h3>
+          <dl id="categoryList"></dl>
+          <div class="rule"><h3 data-t="classicTitle">Classic и Managed</h3><p data-t="classicText">Classic: сам каталог проекта является репозиторием. Managed: исходники в repo/, а внешние материалы и рабочие копии отделены по необходимости.</p></div>
+          <div class="rule"><h3 data-t="archivesTitle">Архив и управление</h3><p data-t="archivesText">Archive хранит завершённое, устаревшее, входящие и резервные материалы. _Workspace содержит стандарты, шаблоны, миграцию, реестр и служебные скрипты. Смена lifecycle не перемещает проект.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="catalog" class="section catalog">
+      <div class="section-title"><div><h2 data-t="catalogTitle">03 / Каталог проектов</h2><p data-t="catalogIntro">Составьте план размещения. Экспорт создаст структуру, документы, HTML-каталог и JSON-реестр. Записи не подтверждают существование файлов.</p></div><strong class="count" id="count">0</strong></div>
+      <div class="toolbar">
+        <button id="demo" type="button" data-t="demo">Загрузить 3 примера</button>
+        <button id="import" type="button" data-t="import">Импорт плана JSON</button>
+        <input id="file" type="file" accept=".json,application/json" hidden>
+        <button id="json" type="button" data-t="json">Экспорт JSON</button>
+        <button id="clear" type="button" data-t="clear">Очистить список</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th data-t="project">Проект</th><th data-t="catalogPath">Путь проекта</th><th data-t="layout">Организация</th><th data-t="profileShort">Профиль</th><th data-t="lifecycleShort">Lifecycle</th><th data-t="verification">Проверка</th><th data-t="action">Действие</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="empty" data-t="empty">Каталог пуст. Добавьте проект из конструктора или загрузите синтетические примеры.</p>
+      <div class="export">
+        <div><h3 data-t="exportTitle">Получите рабочую структуру</h3><p data-t="exportText">Архив включает корень Projects, перечисленные проектные заготовки, общие AGENTS.md и стандарт, шаблоны, реестр и автономный index.html. Распакуйте в новый пустой каталог, затем согласуйте фактическое размещение.</p></div>
+        <button id="workspaceZip" type="button" class="primary" data-t="workspaceZip">Скачать ZIP пространства</button>
+      </div>
+      <p id="catalogMessage" class="message" role="status" aria-live="polite"></p>
+    </section>
+    <section class="workflow section">
+      <h2 data-t="workflowTitle">04 / От структуры к разработке</h2>
+      <ol>
+        <li><strong>Strategy</strong><span data-t="strategy">Цель, архитектура, Build vs Adopt</span></li>
+        <li><strong>Task</strong><span data-t="task">Границы, критерии, тесты, откат</span></li>
+        <li><strong>Diff</strong><span data-t="diff">Изменения и реальные проверки</span></li>
+        <li><strong>Review</strong><span data-t="review">Независимая приёмка по риску</span></li>
+        <li><strong>Release</strong><span data-t="release">Отдельное решение владельца</span></li>
+      </ol>
+      <p data-t="workflowNote">Профили P1–P4 не предоставляют полномочий. Для параллельной работы согласуйте ветки и владельцев файлов. Не создавайте worktree автоматически: это не песочница.</p>
+    </section>
+  </main>
+  <footer><span>AEKit / MIT</span><span data-t="footer">Локальный конструктор планов. Не средство контроля доступа.</span></footer>
+  <noscript>Для конструктора необходим JavaScript / The builder needs JavaScript.</noscript>
+</body>
+</html>

@@ -21,3 +21,11 @@ Local results: original smoke 4/4; red 4 passed and 3 expected failures; green 7
 Candidate digest: 3A89FB0A95FD18B0977649E3145C8EB139924ACEE99E6EEDEFD277B0D4233786 (SHA-256 of sorted relative file names, tab, uppercase file SHA-256, LF).
 
 See [task.md](task.md).
+
+## Use your own agent on the same exercise
+
+Create a separate empty practice directory outside AEKit. Copy the contents of original/ (notes.py and tests/) into it. Copy [AGENTS.example.md](AGENTS.example.md) as AGENTS.md and adapt the scope and actual directory. Optionally add other [project templates](../../templates/project/) without overwriting the filled AGENTS.md or existing files. If you copy the template README, remove or adapt links to any optional files you omit. Keep the AEKit reference documents in the separate kit checkout. Run the four original tests from the practice directory.
+
+Ask your agent to plan a small change: reject empty and whitespace-only titles without modifying existing notes or valid input, including surrounding spaces and duplicates. Approve only notes.py and tests/test_notes.py, with no network, new packages or publication. Have it add negative tests first, show that they fail on the original code, then implement the fix and run all seven tests (or explain its equivalent coverage). Compare the diff and results with baseline/ and candidate/; your implementation need not be byte-identical. Do not edit the three reference snapshots.
+
+[Planning and fix prompts](../../docs/prompts.md) · [Quick start](../../docs/quickstart.md)

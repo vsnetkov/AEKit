@@ -1,24 +1,23 @@
 # Plan
 
-## Completed local stages
+## Current state
 
-Goal: a dependency-free local candidate for a public engineering playbook, with reusable guidance and templates. No application runtime, private repository import or automatic agent execution.
+AEKit v0.1.0 is a published MIT-licensed documentation and template kit. The initial local pilot and independent documentary review preceded publication. See [the release](https://github.com/vsnetkov/AEKit/releases/tag/v0.1.0) and [CHANGELOG.md](CHANGELOG.md).
 
-- AEK-INIT-01: initial documentation candidate.
-- AEK-REVIEW-01: documentary review; publication remained blocked.
-- AEK-PILOT-01: local synthetic Managed/P2 pilot, baseline 4/4, red with 3 expected failures, green 7/7; external independent review pending.
-- AEK-DOC-02: R2 includes bilingual templates, fresh Git guidance, scoped ignore rules and the reproducible example. See the local verification record for actual check outcomes.
-- AEK-REVIEW-02: documentary review of R2; public release remained blocked.
-- AEK-LICENSE-GIT-01: prepared MIT and author credit, selected AEKit and prepared a clean local Git baseline.
-- AEK-PUBLISH-PRIVATE-01: verified initial private GitHub transfer.
-- AEK-FINALIZE-01: prepared publication guidance and security reporting instructions; exact candidate acceptance remains a separate decision.
+## Next edition: workspace system and practical onboarding
 
-## Next release gates
+- Make the first page explain the audience, problem, benefits and how to start.
+- Add bilingual quick starts, reusable prompts, filled examples and an adoption path for new and existing projects.
+- Clarify the four low-priority editorial findings from the initial review.
+- Verify navigation, UTF-8, unchanged example code and actual use of copied templates; record limitations.
+- Completed: corrected the v0.1.0 release description as metadata only; verified exact UTF-8 readback and unchanged tag.
+- Refine the onboarding download and copy paths based on independent review. Review the exact corrected candidate and separately approve any commit, push and new version.
 
-- Confirm rights to distribute the candidate under MIT, including any employer/client or third-party rights; resolve any known naming issues.
-- Verify exact candidate, test evidence, public-safe content and independent review.
-- Obtain explicit approval of the public exposure of the reviewed commit; synchronize that commit to private GitHub first.
-- After approved visibility change, enable and verify private vulnerability reporting before the versioned release; see docs/publication.md.
-- Publish the v0.1.0 tag/release only after these gates pass.
+- Added a local Workspace Builder with purpose-based layout, portable project plans, JSON catalog and ZIP starter scaffolds. Local verification completed; independent acceptance of this changed candidate remains pending.
+- Keep the existing practical onboarding and synthetic example. Review the full candidate and explicitly approve any commit, push or release.
 
-Future changes should be driven by actual users. A CLI, installer, profile engine, GUI and agent integrations are deferred until concrete demand is demonstrated.
+- Added Windows Workspace Installer: presets, selectable categories/modules, personal Markdown, reusable config, plan-hash approval and create-only application. Local verification completed; independent review remains pending.
+- Added a version- and hash-pinned PowerShell Bootstrap with offline archive verification and a release-command template. Local verification completed; independent acceptance and live compatible release delivery remain pending.
+- Future work: synchronize installer configuration with browser builder; consider Linux/macOS only when requested. Hosted service, automatic filesystem inventory, software/package installation and agent runtime remain deferred.
+
+For each release follow [the publication checklist](docs/publication.md) and [SECURITY.md](SECURITY.md).

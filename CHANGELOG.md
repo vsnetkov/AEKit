@@ -6,7 +6,7 @@
 - Added reusable project, task, review and ADR templates and a synthetic example.
 - Prepared contribution, security and publication guidance.
 
-This is a local candidate, not a tagged, licensed or published release.
+At that stage this was a local candidate, not a tagged, licensed or published release.
 
 ## 0.1.0 candidate R2 — 2026-12-24
 
@@ -26,3 +26,37 @@ This is a local candidate, not a tagged, licensed or published release.
 - Verified the initial private GitHub transfer and clarified the provenance and publication checklist.
 - Defined the security reporting channel, safe fallback and verification order for the public launch.
 - Aligned version information in both README files without claiming that a release has occurred.
+
+## 0.1.0 public release
+
+- Published [v0.1.0](https://github.com/vsnetkov/AEKit/releases/tag/v0.1.0) under MIT. The release tag identifies the reviewed commit. Private vulnerability reporting was enabled and public access verified.
+
+## Unreleased — practical onboarding
+
+- Reworked both README files around audience, benefits, quick start and the runnable example.
+- Added bilingual quick-start guides, six prompt categories and filled Synthetic Notes agent instructions and task record in Russian.
+- Added a repeatable exercise with the user's own coding agent; retained all three reference code snapshots.
+- Clarified Git HEAD, standard version labels, license history and the Russian unknown-script safety rule.
+- Corrected the existing v0.1.0 release description without changing its tag. Clarified matching-edition downloads and safe copying, and refined prompts for features and repositories without commits.
+
+## Unreleased — workspace system
+
+- Added a local, dependency-free Workspace Builder: 11 placement directions, Classic/Managed layouts, independent risk profiles and declared lifecycle.
+- Added catalog editing, strict JSON import/export, portable project/workspace ZIP scaffolds, common instructions and a standalone HTML catalog.
+- Reorganized both README files around workspace structure; added bilingual instructions and actual synthetic UI previews.
+- Verified model and ZIP rules, local Chromium interactions and archive readback. No existing project relocation, Git setup, dependency installation or publication.
+
+## Unreleased — Windows workspace installer
+
+- Added setup.cmd and setup.ps1, interactive RU/EN setup, four presets, selected categories/modules, custom directions and Markdown templates.
+- Added create-only deployment with no-write preview, exact plan hash, existing-file preservation and verified file creation. Extend preserves canonical project registries and does not discover or move projects.
+- Added saved content-addressed configurations, JSON plan/report and isolated Windows integration tests. No network, Git mutations, package installation or policy changes.
+
+## Unreleased — PowerShell Bootstrap
+
+- Added bootstrap.ps1 with pinned version and SHA-256, restricted HTTPS delivery, offline mode, bounded and validated ZIP extraction, fresh staging and optional wizard launch.
+- Added a release-command template that verifies the launcher before execution, bilingual guides and offline integration tests. Compatible release assets and the exact command must be published and verified separately.
+
+- Hardened Windows path validation: reject reserved Git path segments and check ancestors root-first before descendant metadata access. Added negative regression coverage and strict filename checks.
+
+- Put the actual workspace outcome and Classic/Managed project trees at the top of both README files. Distinguished optional and manually added folders, empty scaffolds and existing-project preservation.

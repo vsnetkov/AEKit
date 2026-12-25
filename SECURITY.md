@@ -1,6 +1,6 @@
 # Security
 
-AEKit is engineering guidance and a synthetic example, not a security product or permission boundary. Copying an AGENTS.md file or choosing P4 does not enforce isolation or certify software.
+AEKit includes engineering guidance, a synthetic example, a local JavaScript Workspace Builder, a Windows Installer and an HTTPS Bootstrap. It is not a security product or permission boundary. Copying an AGENTS.md file or choosing P4 does not enforce isolation or certify software.
 
 ## Reporting
 

@@ -4,7 +4,7 @@ AEKit is intended for open-source distribution under [MIT](../LICENSE). [AUTHORS
 
 ## Provenance and rights
 
-The kit contains engineering guidance and templates developed from the project's own working practices, with AI-assisted drafting and editing, and an isolated synthetic Python example using the standard library. The MIT license text is included as the selected license. No application runtime, private repository history or third-party software dependency is intended to be distributed with the kit.
+The kit contains engineering guidance and templates developed from the project's own working practices, with AI-assisted drafting and editing, an isolated synthetic Python example using the standard library, a local JavaScript Workspace Builder, a Windows PowerShell Installer and an HTTPS Bootstrap. The MIT license text is included as the selected license. No application runtime, private repository history or third-party software dependency is intended to be distributed with the kit.
 
 For each release, verify actual contents and provenance. The owner must confirm the right to distribute the material under MIT, including any employer, client or third-party restrictions, applicable notices and any known naming-rights concerns. Selection of the repository name is not trademark clearance.
 

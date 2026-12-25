@@ -1,0 +1,188 @@
+{
+  "categories": [
+    "Products",
+    "Clients",
+    "Business",
+    "Media",
+    "Web",
+    "Internal/AI",
+    "Internal/Data",
+    "Internal/Infrastructure",
+    "Internal/Knowledge",
+    "Internal/Studio",
+    "Internal/Utilities",
+    "Archive"
+  ],
+  "modules": [
+    "ProjectBuilder",
+    "ProjectCatalog",
+    "GitWorkflow",
+    "AgentKit",
+    "SecurityKit",
+    "ReleaseKit",
+    "RecoveryKit",
+    "DocumentationKit",
+    "CustomTemplates"
+  ],
+  "presets": {
+    "minimal": {
+      "categories": [
+        "Products",
+        "Archive"
+      ],
+      "modules": [
+        "DocumentationKit"
+      ]
+    },
+    "developer": {
+      "categories": [
+        "Products",
+        "Clients",
+        "Web",
+        "Internal/AI",
+        "Internal/Infrastructure",
+        "Internal/Knowledge",
+        "Internal/Utilities",
+        "Archive"
+      ],
+      "modules": [
+        "ProjectBuilder",
+        "ProjectCatalog",
+        "GitWorkflow",
+        "AgentKit",
+        "SecurityKit",
+        "ReleaseKit",
+        "RecoveryKit",
+        "DocumentationKit"
+      ]
+    },
+    "studio": {
+      "categories": [
+        "Products",
+        "Clients",
+        "Business",
+        "Web",
+        "Media",
+        "Internal/Studio",
+        "Internal/AI",
+        "Internal/Utilities",
+        "Archive"
+      ],
+      "modules": [
+        "ProjectBuilder",
+        "ProjectCatalog",
+        "GitWorkflow",
+        "AgentKit",
+        "DocumentationKit",
+        "RecoveryKit"
+      ]
+    },
+    "full": {
+      "categories": [
+        "Products",
+        "Clients",
+        "Business",
+        "Media",
+        "Web",
+        "Internal/AI",
+        "Internal/Data",
+        "Internal/Infrastructure",
+        "Internal/Knowledge",
+        "Internal/Studio",
+        "Internal/Utilities",
+        "Archive"
+      ],
+      "modules": [
+        "ProjectBuilder",
+        "ProjectCatalog",
+        "GitWorkflow",
+        "AgentKit",
+        "SecurityKit",
+        "ReleaseKit",
+        "RecoveryKit",
+        "DocumentationKit",
+        "CustomTemplates"
+      ]
+    }
+  },
+  "core": {
+    "en": {
+      "readme": "# Workspace\n\nAEKit organizes projects by purpose. Keep one canonical root per project; choose layout and risk independently. Selected directories are a plan, not an inventory. Read [AGENTS.md](AGENTS.md) and [the standard](_Workspace/standards/engineering-standard.md). Optional modules: _Workspace/modules. Saved configurations: _Workspace/installer/configs. Extend preserves existing files and does not reconcile the live catalog or placement registry.\n",
+      "agents": "# Workspace agent instructions\n\nExplicitly load README, the engineering standard, actual placement registry and project-local rules. Verify paths, ancestors, Git and scope. Agree Strategy -> Task -> Diff, checks and recovery. No access to other projects, secrets, unknown scripts or production without authorization. Git mutations and publication need separate approval. Lifecycle and planning records do not prove readiness. Worktrees are not sandboxes. Report actual checks and omissions.\n",
+      "catalogTitle": "Workspace catalog",
+      "catalogText": "New workspace scaffold. No discovered projects. Register actual projects after verifying paths."
+    },
+    "ru": {
+      "readme": "# Рабочее пространство\n\nAEKit организует проекты по назначению. У проекта один канонический корень; layout и профиль риска выбираются независимо. Выбранные каталоги — план, а не инвентаризация. Прочитайте [AGENTS.md](AGENTS.md) и [инженерный стандарт](_Workspace/standards/engineering-standard.md). Дополнительные модули: _Workspace/modules. Конфигурации: _Workspace/installer/configs. Extend сохраняет существующие файлы и не изменяет действующий каталог и реестр размещения.\n",
+      "agents": "# Общие инструкции агентам\n\nЯвно загрузите README, стандарт, фактический реестр размещения и локальные правила проекта. Проверьте пути, родительские ссылки, Git и согласованную область. Strategy → Task → Diff: цель, границы, критерии, тесты и восстановление. Не обращайтесь к соседним проектам, секретам, неизвестным скриптам и production без разрешения. Git-мутации и публикация отдельно. Lifecycle и план не доказывают готовность. Worktree не песочница. Фиксируйте реальные проверки и пропуски.\n",
+      "catalogTitle": "Каталог рабочего пространства",
+      "catalogText": "Заготовка новой среды. Обнаруженных проектов нет. Регистрируйте реальные проекты после проверки путей."
+    }
+  },
+  "guides": {
+    "ProjectBuilder": {
+      "en": "# Project Builder\n\nOpen index.html in this directory locally. It plans standard AEKit categories and exports ZIP/JSON. Custom installer categories and selected directions are not automatically synchronized. For custom paths use the saved installer configuration. Extract archives only to a new empty staging directory. No Git or agent execution.\n",
+      "ru": "# Конструктор проектов\n\nОткройте index.html в этой папке локально. Он планирует стандартные категории AEKit и экспортирует ZIP/JSON. Пользовательские категории и выбранные направления установщика пока не синхронизируются автоматически. Для своих путей используйте сохранённую конфигурацию. Распаковывайте архивы только в новую пустую папку. Git и агенты автоматически не запускаются.\n"
+    },
+    "ProjectCatalog": {
+      "en": "# Project catalog\n\nNew mode creates an empty root catalog and catalog JSON. Register actual projects after verifying their paths. Extend never creates or changes canonical index.html or placement/catalog registries. Reconcile manually. Lifecycle is not verification.\n",
+      "ru": "# Каталог проектов\n\nNew создаёт пустой каталог в корне и JSON-каталог. Регистрируйте реальные проекты после проверки путей. Extend не создаёт и не изменяет канонические index.html и реестры. Согласуйте их вручную. Lifecycle не является проверкой.\n"
+    },
+    "GitWorkflow": {
+      "en": "# Git workflow\n\nCheck canonical root, branch, status, HEAD and worktrees. Before the first commit record file hashes. Use actual main/master, feature/, fix/, security/, experiment/, docs/, release/ as needed. Agree distinct worktrees and shared file owners. Check diff, tests and parent before integration. No Git mutations without separate permission; worktree is not a sandbox.\n",
+      "ru": "# Git и параллельная работа\n\nПроверьте корень, ветку, status, HEAD и worktrees. До первого коммита зафиксируйте хэши. Используйте фактическую main/master, feature/, fix/, security/, experiment/, docs/, release/ по необходимости. Согласуйте worktree и владельцев общих файлов. До интеграции проверьте diff, тесты и базу. Git-мутации отдельно. Worktree не песочница.\n"
+    },
+    "AgentKit": {
+      "en": "# Agent kit\n\nUse your existing coding agent. Prompt: Read applicable AGENTS.md and standard. Inspect without edits. Propose Strategy and Task with paths, tests and stop conditions. After approval implement only that scope. Report actual Diff, results and omissions. No commit/deploy without permission. Give a separate reviewer the exact candidate and criteria for read-only review.\n",
+      "ru": "# Работа с ИИ-агентами\n\nИспользуйте привычный агент. Промпт: прочитай применимые AGENTS.md и стандарт. Изучи состояние без изменений. Предложи Strategy и Task с путями, тестами и условиями остановки. После согласования выполни только эту область. Представь фактический Diff, результаты и пропуски. Не коммить и не публикуй без разрешения. Отдельному проверяющему передай точный кандидат и критерии для read-only проверки.\n"
+    },
+    "SecurityKit": {
+      "en": "# Security baseline\n\nChoose controls by actual data and effects. Verify path confinement, least privilege, server-side authorization, secret handling, dependencies and resource limits where applicable. Use synthetic data and negative tests. Do not execute unknown scripts or grant permissions from model output. Reconcile uncertain effects before retry. Report residual risk.\n",
+      "ru": "# Базовая безопасность\n\nВыбирайте меры по данным и последствиям. Проверяйте границы путей, минимальные полномочия, серверную авторизацию, секреты, зависимости и ограничения ресурсов. Используйте синтетические данные и негативные тесты. Не запускайте неизвестные скрипты и не выдавайте права из вывода модели. Проверяйте неопределённые эффекты до повторения. Указывайте остаточные риски.\n"
+    },
+    "ReleaseKit": {
+      "en": "# Release gate\n\nPin candidate identity and environment. Verify agreed diff, build/tests, permissions, dependencies, data effects and recovery. Review separately where applicable. Record PASS/FAIL/BLOCKED/NOT RUN and omissions. Stop on blockers; obtain separate owner approval before release/deploy.\n",
+      "ru": "# Приёмка и выпуск\n\nЗафиксируйте точную версию и среду. Проверьте diff, сборку/тесты, права, зависимости, последствия и восстановление. При необходимости отдельная проверка. Зафиксируйте PASS/FAIL/BLOCKED/NOT RUN и пропуски. Остановитесь при блокерах; до выпуска отдельное решение владельца.\n"
+    },
+    "RecoveryKit": {
+      "en": "# Recovery checklist\n\nIdentify repositories, databases, runtime and uncommitted material. Define recovery objectives, independent backup destination, retention and access. Record hashes and rehearse restore separately. Git and same-disk copies do not replace backups. Agree rollback before mutation; reconcile uncertain effects first. This is guidance, not a backup program.\n",
+      "ru": "# Восстановление\n\nОпределите репозитории, БД, runtime и незакоммиченные материалы. Согласуйте цели, независимое место резервирования, сроки хранения и доступ. Фиксируйте хэши, проверяйте восстановление отдельно. Git и копии на том же диске не заменяют резервирование. До изменений согласуйте откат; при неизвестном эффекте проверьте состояние. Это инструкция, не программа резервирования.\n"
+    },
+    "DocumentationKit": {
+      "en": "# Documentation kit\n\nUse _Workspace/templates/project and task.md, review.md, adr.md under _Workspace/templates. Copy only needed files, fill actual facts and preserve local rules. Adapt links if omitting files. No template grants authority.\n",
+      "ru": "# Документация проекта\n\nИспользуйте _Workspace/templates/project и task.md, review.md, adr.md в _Workspace/templates. Копируйте только нужное, заполняйте факты и сохраняйте локальные правила. Исправляйте ссылки при пропуске файлов. Шаблон не выдаёт полномочий.\n"
+    },
+    "CustomTemplates": {
+      "en": "# Personal templates\n\nOnly explicit Markdown text is stored in _Workspace/templates/custom. Review before sharing or giving it to an agent. Never include secrets or live customer data. Setup copies text as data, not code. Existing files are preserved.\n",
+      "ru": "# Собственные шаблоны\n\nВ _Workspace/templates/custom сохраняются явно переданные Markdown-тексты. Проверяйте их перед передачей агенту или публикацией. Не включайте секреты и реальные клиентские данные. Установщик копирует текст как данные, не исполняет его. Существующие файлы сохраняются.\n"
+    }
+  },
+  "wizard": {
+    "en": {
+      "root": "Absolute local workspace path (parent must exist)",
+      "mode": "Mode (New/Extend, default New)",
+      "preset": "Preset (minimal/developer/studio/full, default developer)",
+      "categories": "Select directions",
+      "choose": "Comma-separated numbers; Enter keeps defaults; - selects none",
+      "custom": "Custom directions, e.g. Research,Internal/Automation (Enter skips)",
+      "modules": "Select modules",
+      "templateWarning": "Only explicit Markdown; no secrets or real customer data. Files are copied, not executed.",
+      "template": "Absolute path to a personal .md file (Enter finishes)",
+      "warning": "Review target and all actions. Do not use a concurrently modified workspace. Existing files are kept.",
+      "confirm": "Type APPLY to create exactly this plan; anything else cancels"
+    },
+    "ru": {
+      "root": "Абсолютный локальный путь рабочей среды (родитель должен существовать)",
+      "mode": "Режим (New/Extend, по умолчанию New)",
+      "preset": "Набор (minimal/developer/studio/full, по умолчанию developer)",
+      "categories": "Выберите направления",
+      "choose": "Номера через запятую; Enter — текущий набор; - — ничего",
+      "custom": "Свои направления, например Research,Internal/Automation (Enter — пропуск)",
+      "modules": "Выберите модули",
+      "templateWarning": "Только явно выбранные Markdown-файлы. Без секретов и реальных данных клиентов. Текст копируется, не исполняется.",
+      "template": "Абсолютный путь к своему .md (Enter — закончить)",
+      "warning": "Проверьте путь и все действия. Не меняйте среду параллельно. Существующие файлы сохраняются.",
+      "confirm": "Введите APPLY для создания по этому плану; любой другой ответ отменяет"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Engineering standard
 
-Version: 0.1 candidate, revision R2. The standard describes recommended engineering practices, not a certification or permission system.
+Standard: 0.1, revision R2 (included in AEKit v0.1.0; later working editions may contain editorial clarifications). The standard describes recommended engineering practices, not a certification or permission system.
 
 ## 1. Scope and authority
 

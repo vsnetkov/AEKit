@@ -1,0 +1,25 @@
+{
+  "schema": "AEKit.Setup.v1",
+  "language": "ru",
+  "categories": [
+    "Products",
+    "Internal/AI",
+    "Archive"
+  ],
+  "customCategories": [
+    "Research",
+    "Internal/Automation"
+  ],
+  "modules": [
+    "ProjectBuilder",
+    "ProjectCatalog",
+    "DocumentationKit",
+    "CustomTemplates"
+  ],
+  "customTemplates": [
+    {
+      "name": "research-task.md",
+      "content": "# Исследовательская задача\n\nЦель, гипотеза, ограничения, источники и критерии проверки.\n"
+    }
+  ]
+}
