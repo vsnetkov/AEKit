@@ -114,27 +114,16 @@ In New mode with ProjectCatalog selected, the installer creates an empty local c
 
 ## 4. How to start
 
-First published version: [v0.1.0](https://github.com/vsnetkov/AEKit/releases/tag/v0.1.0). The installer, builder, Bootstrap, quick start and prompt library require an edition containing these files, not the v0.1.0 archive.
+1. **Get AEKit.** This guide covers v0.2.1 and the same v0.2.0 installer and builder. If you already have a verified full local kit, use it. Otherwise choose a published compatible edition from [GitHub Releases](https://github.com/vsnetkov/AEKit/releases) and copy its complete PowerShell Bootstrap block, which verifies the pinned script and archive hashes. Alternatively, download the matching full ZIP, verify its published SHA-256, extract it to a separate directory and double-click `setup.cmd`. Until v0.2.1 is published, use v0.2.0 for online installation; use unpublished candidates only as reviewed local archives.
+2. **Prepare a workspace.** In the wizard choose New, a new empty local destination and the Developer preset (keep ProjectBuilder). Review the planned paths and type APPLY only if correct. Use Extend for an existing workspace. The [installer guide](deploy/README.md) explains the choices.
+3. **Create your first project.** Open `_Workspace/modules/ProjectBuilder/index.html` in the installed workspace. For example, enter PortfolioSite, choose Web, Classic, P2 and PROPOSED. Inspect the plan, download the project ZIP and extract it to a separate empty directory. Copy only the new project folder to the reviewed destination; never extract over an existing workspace. Add the plan to the builder catalog and save its JSON separately if needed.
+4. **Start development.** Open the new project folder in your coding agent and pass it the generated planning prompt. Adapt README.md and AGENTS.md to your real task. Approve the scope and checks before changes.
 
-**Windows PowerShell.** For a compatible published edition, copy its verified one-command Bootstrap from the release notes. It downloads the fixed version, checks two SHA-256 hashes and opens the wizard. [Bootstrap guide](deploy/bootstrap.md).
-
-If you already downloaded the complete kit, open PowerShell in its directory and run:
-
-~~~powershell
-.\setup.ps1
-~~~
-
-You can also double-click setup.cmd. Choose Minimal, Developer, Studio or Full, select folders and modules, inspect the plan and type APPLY. Use Extend for an existing workspace.
-
-[Installer and automation guide](deploy/README.md) · [Example configuration](deploy/example-config.json)
-
-**New project.** Open `workspace/index.html` locally. Choose Products → TaskBoard → Managed / P2, inspect the tree and export a starter ZIP. Extract it into a separate empty directory. Copy the generated prompt into your coding agent.
+[Detailed quick start](docs/quickstart.md) · [Bootstrap guide](deploy/bootstrap.md) · [Workspace Builder guide](workspace/README.md)
 
 ![Actual workspace builder on a synthetic project](workspace/preview-en.png)
 
-[Workspace Builder guide](workspace/README.md)
-
-The builder does not scan disks or mutate your existing workspace. Scaffold checks are NOT RUN. AEKit does not produce a working application, automatically run Git or coding agents, or grant permissions.
+The kit does not install applications, run agents, initialize Git, scan disks or synchronize the installed registry automatically. The builder is plan-only; custom installer categories are not yet synchronized to it.
 
 ## Why use it?
 
@@ -150,8 +139,8 @@ For solo builders, vibe coders, experienced developers and small teams using too
 
 ## Start with one task
 
-1. Use the same edition as this guide: if you already have this checkout, use it. If reading the main branch on GitHub, use Code → Download ZIP or clone into a separate directory. If reading a tagged edition containing this guide, use its matching release archive. The v0.1.0 archive does not contain this guide.
-2. Copy the [project templates](templates/project/) you need into your own project. Do not overwrite existing instructions. Fill in AGENTS.md first: project scope, forbidden actions and real test commands.
+1. Follow the [quick start](docs/quickstart.md) for a new project, or adopt the guidance in your existing project without restructuring it.
+2. Review and adapt the generated or existing AGENTS.md, especially scope, forbidden actions and actual verification commands. Do not overwrite existing instructions.
 3. Pick one small task and use this prompt in your coding agent:
 
 > Read the applicable AGENTS.md and project README. Inspect the current state without changing files. Propose the smallest fix for my task, the allowed paths, tests and stop conditions. After my approval, implement only that scope. Report the actual diff, test results and any checks not run. Do not commit or deploy without authorization.

@@ -1,26 +1,21 @@
-# Quick start: your first task with AEKit
+# Quick start: from an empty workspace to your first project
 
 [Русский](ru/quickstart.md) · [Home](../README.md) · [Prompts](prompts.md)
 
 ## 1. Get the kit
 
-Use the same edition as this guide. If you already have a local checkout containing this file, keep it. If reading this guide on GitHub's main branch, choose Code → Download ZIP and extract to a separate directory, or, if Git is installed, run in a directory that does not already contain AEKit:
+This guide covers v0.2.1 and the same v0.2.0 installer and builder. If you already have a verified full local kit, use it. Otherwise choose a published compatible edition from [GitHub Releases](https://github.com/vsnetkov/AEKit/releases) and copy its complete PowerShell Bootstrap block, which verifies the pinned script and archive hashes. Alternatively, download the matching full ZIP, verify its published SHA-256, extract it to a separate directory and double-click `setup.cmd`. Until v0.2.1 is published, use v0.2.0 for online installation; use unpublished candidates only as reviewed local archives. See [Bootstrap](../deploy/bootstrap.md) and [Installer](../deploy/README.md).
 
-```bash
-git clone https://github.com/vsnetkov/AEKit.git
-```
+## 2. New workspace and first project
 
-The clone command downloads the current default branch. If reading a tagged edition containing this guide, use the matching archive from [GitHub Releases](https://github.com/vsnetkov/AEKit/releases) instead. The v0.1.0 archive predates this guide and does not include the prompt library or filled examples. No installation of AEKit is needed. A text editor is enough for the guidance; the Synthetic Notes test example requires Python (3.12.10 is the locally tested version).
+1. In the wizard choose New, a new empty local target and the Developer preset with ProjectBuilder selected. Review the plan before typing APPLY.
+2. Open `_Workspace/modules/ProjectBuilder/index.html` inside the new workspace. Enter PortfolioSite, category Web, layout Classic, profile P2, lifecycle PROPOSED.
+3. Inspect the path and tree. Download the project ZIP. Extract it to a separate empty directory, then copy only the new PortfolioSite folder into the approved Web directory of your workspace. Never extract over an existing workspace. Add the plan to the builder catalog and export its JSON separately for reuse.
+4. Open the new project folder in your coding agent. Adapt README.md, AGENTS.md and actual verification commands to your project, and pass the generated planning prompt. Approve Git initialization separately if needed. Start with one bounded task.
 
-## 2. New project: start small
+The builder exports plans and scaffolds, not a running application. Its catalog is not automatically synchronized with the installed workspace registry, and custom installer categories are not synchronized to the builder. Do not overwrite registries with proposed exports. See the [Builder guide](../workspace/README.md).
 
-Suppose you are building a local notes catalog with no accounts or database. Choose P2 if you intend to maintain it, or P1 for a disposable experiment. For one agent, Classic (one project directory and one Git working tree) is usually enough. Managed can help with concurrent tasks.
-
-In a new separate project directory, create README.md and AGENTS.md from the [English templates](../templates/project/). Copy only the files you need, not all of AEKit. Fill in the project purpose, constraints and actual verification commands. Add plan.md, CHANGELOG.md and .gitignore when useful; remove or adapt links in the copied README to any files you omit. Inspect Git ignore rules before staging.
-
-See the [filled AGENTS example](../examples/synthetic-notes/AGENTS.example.md). It is a teaching example, not a permission grant. Adapt the path, commands and allowed effects. If Git has not been initialized, do not invent a commit; approve initialization separately.
-
-Open your project in your coding agent. Explicitly supply the applicable standard (or relevant rules) and project instructions. Do not give the agent access to all neighboring projects. Begin with the [planning prompt](prompts.md#plan).
+For another operating system or an existing project, the [templates](../templates/project/) and standalone browser builder can be used without the Windows installer. Preserve existing instructions and architecture. The [filled AGENTS example](../examples/synthetic-notes/AGENTS.example.md) is a teaching example, not a permission grant. Limit agent access to the project.
 
 ## 3. Existing project: adopt without restructuring
 

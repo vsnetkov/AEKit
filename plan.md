@@ -2,9 +2,16 @@
 
 ## Current state
 
-AEKit v0.1.0 is a published MIT-licensed documentation and template kit. The initial local pilot and independent documentary review preceded publication. See [the release](https://github.com/vsnetkov/AEKit/releases/tag/v0.1.0) and [CHANGELOG.md](CHANGELOG.md).
+AEKit is an MIT-licensed workspace and engineering kit. The v0.2.1 edition refreshes documentation only, using the same implementation as v0.2.0. See [the previous release](https://github.com/vsnetkov/AEKit/releases/tag/v0.2.0) and [CHANGELOG.md](CHANGELOG.md). The first release v0.1.0 is historical.
 
-## Next edition: workspace system and practical onboarding
+## Active focus
+
+- Keep the first-launch workflow short: verified release, workspace setup, first project, agent prompt.
+- Prefer the existing installer and builder; no new module without demonstrated practical need.
+- Local isolated developer-preset setup and first synthetic project export/placement verified. Bilingual onboarding revised in the documentation-only v0.2.1 edition.
+- Consider installer/builder category synchronization only after practical use confirms the need.
+
+## Historical development notes (through v0.2.0)
 
 - Make the first page explain the audience, problem, benefits and how to start.
 - Add bilingual quick starts, reusable prompts, filled examples and an adoption path for new and existing projects.
